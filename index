@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>christmas '26</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+ * { box-sizing: border-box; }
+ body {
+  margin: 0; height: 100vh; height: 100dvh;
+  display: flex; justify-content: center; align-items: center;
+  overflow: hidden; font-family: 'Inter', sans-serif;
+  background: radial-gradient(circle at 50% 20%, #24533f 0%, #12362a 50%, #081d18 100%);
+ }
+ .lights {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 2;
+  display: flex; justify-content: space-around;
+  border-top: 2px solid #06120e;
+ }
+ .lights i {
+  width: 12px; height: 18px; border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
+  background: var(--c); box-shadow: 0 0 16px 4px var(--c);
+  animation: twinkle 2.4s ease-in-out infinite;
+ }
+ .lights i:nth-child(4n+1) { --c: #ff6b6b; }
+ .lights i:nth-child(4n+2) { --c: #ffd66b; animation-delay: .6s; }
+ .lights i:nth-child(4n+3) { --c: #7ee0a0; animation-delay: 1.2s; }
+ .lights i:nth-child(4n)   { --c: #8ecbff; animation-delay: 1.8s; }
+ @keyframes twinkle { 50% { opacity: .35; } }
+ .snow {
+  position: fixed; top: -30px; color: #fff; z-index: 1;
+  pointer-events: none; user-select: none;
+  animation: fall linear infinite;
+ }
+ @keyframes fall { to { transform: translate(40px, 110vh) rotate(360deg); } }
+ .card {
+  width: 380px; max-width: 90%; position: relative; z-index: 3;
+  padding: 44px 38px 36px; text-align: center;
+  background: #fff9f0; border-radius: 32px;
+  border: 3px solid #a3242f; outline: 1px dashed #d9b36c; outline-offset: -12px;
+  box-shadow: 0 24px 60px rgba(0,0,0,.4);
+ }
+ .ornament { font-size: 34px; }
+ .sub { font-size: 13px; color: #2f6b4f; text-transform: uppercase; letter-spacing: 3.5px; margin: 6px 0 0; }
+ h1 { font: italic 400 40px 'Playfair Display', serif; color: #a3242f; margin: 8px 0 4px; }
+ .divider { margin: 10px 0 14px; color: #c29a4b; letter-spacing: 8px; }
+ .greeting { font-size: 17px; font-weight: 300; color: #3d2b26; line-height: 1.7; margin: 0 0 22px; }
+ .greeting em { color: #2f6b4f; }
+ input {
+  width: 100%; padding: 14px 18px; border-radius: 28px;
+  border: 1px solid #d9b36c; background: #fff; color: #3d2b26;
+  font: 300 16px 'Inter', sans-serif; text-align: center; outline: none;
+ }
+ input:focus { border-color: #a3242f; box-shadow: 0 0 0 3px rgba(163,36,47,.18); }
+ input::placeholder { color: #a8918a; font-style: italic; }
+ button {
+  margin-top: 18px; padding: 12px 38px; border: none; border-radius: 28px;
+  background: #a3242f; color: #fff; cursor: pointer;
+  font: 500 14px 'Inter', sans-serif; letter-spacing: 1.5px; text-transform: uppercase;
+ }
+ button:hover { background: #7f1a23; }
+ button:focus-visible { outline: 3px solid #d9b36c; outline-offset: 3px; }
+ .footer-note { margin: 24px 0 0; font-size: 13px; font-style: italic; color: #8a6f66; }
+ @media (prefers-reduced-motion: reduce) {
+  .snow { display: none; }
+  .lights i { animation: none; }
+ }
+</style>
+</head>
+<body>
+
+<div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+<div class="card">
+ <div class="ornament">🎄</div>
+ <p class="sub">christmas '26</p>
+ <h1>Merry, Jolly Christmas!</h1>
+ <div class="divider">❄✦❄</div>
+ <p class="greeting">
+  for the ones who made it through<br>
+  <em>unwrap your gift with your special code</em>
+ </p>
+ <input id="code" placeholder="🎁 your code 🎁" aria-label="your flower code" autocomplete="off">
+ <button onclick="go()">open</button>
+ <p class="footer-note">— merry christmas, with love, ailyra —</p>
+</div>
+
+<script>
+ for (let i = 0; i < 45; i++) {
+  const el = document.createElement("div");
+  el.className = "snow";
+  el.textContent = Math.random() < 0.5 ? "❄" : "•";
+  el.style.left = Math.random() * 100 + "vw";
+  el.style.fontSize = 8 + Math.random() * 16 + "px";
+  el.style.opacity = 0.3 + Math.random() * 0.6;
+  el.style.animationDuration = 8 + Math.random() * 10 + "s";
+  el.style.animationDelay = -Math.random() * 18 + "s";
+  document.body.appendChild(el);
+ }
+
+ const passcodes = {
+  "hotchocolate": "marsha.html",
+  "homealone": "cefilz.html",
+ };
+
+ function go() {
+  const val = document.getElementById("code").value.toLowerCase().trim();
+  if (passcodes[val]) {
+   window.location.href = passcodes[val];
+  } else {
+   alert("🎅 ho ho no, wrong code. try again");
+  }
+ }
+
+ document.getElementById("code").addEventListener("keydown", e => {
+  if (e.key === "Enter") go();
+ });
+</script>
+</body>
+</html>
