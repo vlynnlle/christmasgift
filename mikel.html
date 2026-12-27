@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>for you 🎄</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+<style>
+ * { box-sizing: border-box; margin: 0; padding: 0; }
+ body {
+  height: 100vh; height: 100dvh;
+  display: flex; justify-content: center; align-items: center;
+  overflow: hidden; font-family: 'Playfair Display', serif;
+  background: radial-gradient(circle at 50% 20%, #24533f 0%, #12362a 50%, #081d18 100%);
+ }
+ .lights {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 2;
+  display: flex; justify-content: space-around;
+  border-top: 2px solid #06120e;
+ }
+ .lights i {
+  width: 12px; height: 18px; border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
+  background: var(--c); box-shadow: 0 0 16px 4px var(--c);
+  animation: twinkle 2.4s ease-in-out infinite;
+ }
+ .lights i:nth-child(4n+1) { --c: #ff6b6b; }
+ .lights i:nth-child(4n+2) { --c: #ffd66b; animation-delay: .6s; }
+ .lights i:nth-child(4n+3) { --c: #7ee0a0; animation-delay: 1.2s; }
+ .lights i:nth-child(4n)   { --c: #8ecbff; animation-delay: 1.8s; }
+ @keyframes twinkle { 50% { opacity: .35; } }
+ .snow {
+  position: fixed; top: -30px; color: #fff; z-index: 1;
+  pointer-events: none; user-select: none;
+  animation: fall linear infinite;
+ }
+ @keyframes fall { to { transform: translate(40px, 110vh) rotate(360deg); } }
+ .card {
+  width: 520px; max-width: 90%; max-height: 82vh; max-height: 82dvh;
+  position: relative; z-index: 3;
+  display: flex; flex-direction: column;
+  padding: 40px 36px; text-align: center;
+  background: #fff9f0; border-radius: 32px;
+  border: 3px solid #a3242f; outline: 1px dashed #d9b36c; outline-offset: -12px;
+  box-shadow: 0 24px 60px rgba(0,0,0,.4);
+ }
+ h1 {
+  font-weight: 400; font-style: italic; font-size: 34px; line-height: 1.3;
+  color: #a3242f; margin-bottom: 18px; flex-shrink: 0;
+ }
+ .note {
+  font-size: 17px; line-height: 2; color: #3d2b26;
+  white-space: pre-line; overflow-y: auto; padding-right: 6px;
+ }
+ .note::-webkit-scrollbar { width: 6px; }
+ .note::-webkit-scrollbar-thumb { background: #2f6b4f; border-radius: 10px; }
+ @media (prefers-reduced-motion: reduce) {
+  .snow { display: none; }
+  .lights i { animation: none; }
+ }
+</style>
+</head>
+<body>
+
+<div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+<div class="card">
+ <h1>🎄 merry christmas, love 🎄</h1>
+
+ <div class="note">halo mikel :D
+
+Ini keknya first time cece tulis surat buat Mikel ya?
+Haha, aneh ya?
+Jangan freaked out dulu dong.
+Kamu kira Josephine doang yang bisa tulisin kamu surat?
+BTW, I'm totally chill with you and Josephine.
+Malah cece seneng Mikel bisa punya banyak teman, bahkan sampe ada yang suka sama kamu :)
+Aura kamu 100000 ya? Jago nge-rizz sampe bisa dapet Josephine wkwk.
+
+Oke, oke, I promise I'm done being cringe.
+Anyway, I'm here to tell you some things.
+
+Pertama-tama, cece bangga deh sama Mikel yang jago banget nge-coding :)
+Ngga semua anak seumuran kamu bisa sejago kamu loh di-coding!
+Kamu kalau masuk kuliah nanti terus ikut proker pasti cocok di logistik/PT wkwk.
+Tapi, all jokes aside, I really am proud of you.
+Mikel keren, udah lebih tinggi dari cece sekarang (bentar lagi lebihin papa itu), terus udah jago bawa motor lagi (tapi jangan ngebut-ngebut yaa, tetep hati-hati).
+Apa pun achievement kamu, cece tetep sayang dan bangga sama Mikel.
+
+Terusin ngecoding kamu yaaa.
+Cece yakin suatu saat kamu pasti bisa ciptain sesuatu yang keren.
+Entah itu game roblox yang dimainin banyak orang, atau aplikasi super berguna buat dunia ini :D
+Atau kalau engga pun juga gapapa.
+Siapa tahu Mikel ternyata jadi koki di restoran bintang lima haha.
+Atau Mikel jadi CEO perusahaan.
+Atau jangan-jangan... ternyata malah jadi artist gambar (gambar kamu bagus tahu, kamu beneran ada bakat)!
+Mikel mau jadi apa pun itu, cece bangga kok.
+
+Cece tahu Mikel sekarang lagi bingung ya sama hidup kamu?
+Cece juga dulu gitu kok pas seumuran kamu.
+But it'll pass.
+Selama kamu mau mendengarkan kata hati kamu dan coba kenal diri kamu, pasti kamu ngga akan salah jalan.
+Sambil cari Tuhan juga, of course.
+I hope you can feel how much God loves you, just as much as He loves me.
+Tuhan sayang Mikel apa adanya.
+Cece juga.
+You know I'll always accept you and love you for who you are, right?
+
+Granted, sometimes you are annoying as heck.
+Dan Mikel kadang-kadang serem ih kalau marah (kayak >:( gitu mukanya)
+Terus kadang-kadang kamu kek wah gila ni anak berani banget, ngelawan dua cecenya, amah-nya, dan ortunya.
+Tapi... I was once your age too lol.
+I know what it feels like to want to rebel.
+
+But I do hope you know it's not easy for your sisters too.
+I've had some bad experiences in my life I wish and pray that you never have to go through them.
+
+Jadi, kalau kamu mau cerita, feel free to talk to me, ya.
+Karena dulu pas cece mau cerita, rasanya kayak ngga ada orang yang bisa ngerti cece.
+Yah, meskipun mungkin rasanya cece ngga bakalan ngerti, coba cerita aja dulu.
+I promise you, I'll try to understand, even when I can't understand.
+Kalau kamu ngerasa sendirian, as if no one is on your side, you can always count on me to have your back, ya?
+Don't feel like you're alone ya?
+Kalau kamu kesusahan atau apa, tell me. You're not alone.
+
+Tapi jangan soal duit, cece-mu yang satu ini juga ngga ada duit soalnya wkwk.
+I hear you, Mikel. I know you want to buy a lot of things.
+I really wish I can afford those games for you :( but I truly don't have that much money lol.
+I hope that controller was a good Christmas gift.
+Cece suka deh main sama Mikel :) sering-sering main sama cece yaa.
+Overcooked sama Unravel Two aja, jangan Mortal Combat TT
+Cece ngga suka game yang buat kita berantem :( cece mau kita kerja sama di satu tim aja.
+I love working together with you. Cece jadi tahu oh, ternyata Mikel orangnya jago multitasking ya (tapi di game doang wkwk).
+Nanti kita lebih sering main di tahun baru ini ya :)
+
+Semangat ya buat semester terakhir kamu di SMP.
+Buat banyakkkkk memori.
+Kamu bakal kangen sama teman-teman kamu nanti, percayalah.
+Eh, tapi kamu masuk MB sih wkwk. Banyak anak Imma yang masuk MB.
+
+Yah, intinya kamu jalanin semester terakhir kamu di SMP ini dengan baik yaaa. Semoga nanti SMA juga kamu lancar-lancar aja.
+Oke, nanti kamu ultah cece tulisin surat lagi deh kalau kamu mau, tapi yang ini sampe sini dulu ya, hehe.
+Bye-bye, Mikel adek cece paling ganteng.
+
+with love,
+ur beloved cece (aily) </div>
+</div>
+
+<script>
+ for (let i = 0; i < 45; i++) {
+  const el = document.createElement("div");
+  el.className = "snow";
+  el.textContent = Math.random() < 0.5 ? "❄" : "•";
+  el.style.left = Math.random() * 100 + "vw";
+  el.style.fontSize = 8 + Math.random() * 16 + "px";
+  el.style.opacity = 0.3 + Math.random() * 0.6;
+  el.style.animationDuration = 8 + Math.random() * 10 + "s";
+  el.style.animationDelay = -Math.random() * 18 + "s";
+  document.body.appendChild(el);
+ }
+</script>
+</body>
+</html>
