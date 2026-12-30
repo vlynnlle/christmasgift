@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>for you 🎄</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+<style>
+ * { box-sizing: border-box; margin: 0; padding: 0; }
+ body {
+  height: 100vh; height: 100dvh;
+  display: flex; justify-content: center; align-items: center;
+  overflow: hidden; font-family: 'Playfair Display', serif;
+  background: radial-gradient(circle at 50% 20%, #24533f 0%, #12362a 50%, #081d18 100%);
+ }
+ .lights {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 2;
+  display: flex; justify-content: space-around;
+  border-top: 2px solid #06120e;
+ }
+ .lights i {
+  width: 12px; height: 18px; border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
+  background: var(--c); box-shadow: 0 0 16px 4px var(--c);
+  animation: twinkle 2.4s ease-in-out infinite;
+ }
+ .lights i:nth-child(4n+1) { --c: #ff6b6b; }
+ .lights i:nth-child(4n+2) { --c: #ffd66b; animation-delay: .6s; }
+ .lights i:nth-child(4n+3) { --c: #7ee0a0; animation-delay: 1.2s; }
+ .lights i:nth-child(4n)   { --c: #8ecbff; animation-delay: 1.8s; }
+ @keyframes twinkle { 50% { opacity: .35; } }
+ .snow {
+  position: fixed; top: -30px; color: #fff; z-index: 1;
+  pointer-events: none; user-select: none;
+  animation: fall linear infinite;
+ }
+ @keyframes fall { to { transform: translate(40px, 110vh) rotate(360deg); } }
+ .card {
+  width: 520px; max-width: 90%; max-height: 82vh; max-height: 82dvh;
+  position: relative; z-index: 3;
+  display: flex; flex-direction: column;
+  padding: 40px 36px; text-align: center;
+  background: #fff9f0; border-radius: 32px;
+  border: 3px solid #a3242f; outline: 1px dashed #d9b36c; outline-offset: -12px;
+  box-shadow: 0 24px 60px rgba(0,0,0,.4);
+ }
+ h1 {
+  font-weight: 400; font-style: italic; font-size: 34px; line-height: 1.3;
+  color: #a3242f; margin-bottom: 18px; flex-shrink: 0;
+ }
+ .note {
+  font-size: 17px; line-height: 2; color: #3d2b26;
+  white-space: pre-line; overflow-y: auto; padding-right: 6px;
+ }
+ .note::-webkit-scrollbar { width: 6px; }
+ .note::-webkit-scrollbar-thumb { background: #2f6b4f; border-radius: 10px; }
+ @media (prefers-reduced-motion: reduce) {
+  .snow { display: none; }
+  .lights i { animation: none; }
+ }
+</style>
+</head>
+<body>
+
+<div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+<div class="card">
+ <h1>🎄 merry christmas, love 🎄</h1>
+
+ <div class="note">halo filia!
+
+jujur aja ya, kamu bosen ngga sih aku tulisin sesuatu terus? wkwkwk
+kek... ada aja. kemarin kan udah tuh, 25 pesan.
+entah kamu buka semua atau ngga aowkaowk.
+but yeah, I'm back here to tell you merry christmas, my dear Filia, and happy new year.
+I'm so so so soooooo grateful bisa jadi teman kamu selama setahun ini.
+being your friend is one of the best things that ever happened to me.
+you made everything better by just being there.
+
+jujur aja, psyone 2026 (yang kita jadi peserta dan satu kelompok) dan AoU itu bearable karena ada kamu.
+terima kasih ya kamu udah selalu mau temenin aku :(
+waktu aku pertama kali jadi WL di prayer meeting juga.
+padahal kamu ngga harus, but you were there nonetheless.
+how come you're so nice, Filia? :(
+mana kamu waktu itu sampe anterin aku ke halte bus yang satu lagi, padahal kamu jadinya harus muter.
+really? was it necessary to be so nice all the time?
+
+sometimes, I feel like the unluckiest person in the whole world, then I'll look at you and say, "that can't be true. I have Filia as my friend." hahaha
+seriously, though. what did I do to deserve you?
+
+my Filia, kamu harus tahu ini aku aslinya penjahat super villain 3000 tapi karena kamu baik ya udah aku baikin kamu juga mwehehehe.
+kataku kamu emang sebenarnya punya super power yang bisa buat semua orang ngerasa nyaman di dekat kamu sih, Fil.
+soalnya Kim yang paling anti physical touch aja bisa senempel itu sama kamu wkwk.
+
+ANYWAY, intinya terima kasih banyak banyak banyak I loooooovvvvveeee you so muchhh.
+kamu udah kayak cece aku beneran wkwk. I hope you can see me as your sister too.
+thank you for being here, thank you for making my 2026 better.
+I can't wait to make more memories with you in 2027! :D
+semoga di tahun baru ini, kita bisa bertumbuh bareng menjadi pribadi yang lebih baik lagi!
+tentunya juga buat banyak memori baru, ketawa bareng, mukbang bareng lagi...? haha boleh banget sih aku mah.
+
+can't wait to see you again, my lovely Filiaaa (asli kamu pake poni itu lucu banget tauuuu pls bring poni Filia back)
+see you nanti pas masuk kelas ya! :)
+
+with love,
+aily</div>
+</div>
+
+<script>
+ for (let i = 0; i < 45; i++) {
+  const el = document.createElement("div");
+  el.className = "snow";
+  el.textContent = Math.random() < 0.5 ? "❄" : "•";
+  el.style.left = Math.random() * 100 + "vw";
+  el.style.fontSize = 8 + Math.random() * 16 + "px";
+  el.style.opacity = 0.3 + Math.random() * 0.6;
+  el.style.animationDuration = 8 + Math.random() * 10 + "s";
+  el.style.animationDelay = -Math.random() * 18 + "s";
+  document.body.appendChild(el);
+ }
+</script>
+</body>
+</html>
